@@ -1,0 +1,13 @@
+Book_ID,Title,Category,Author
+B001,Introduction to Data Mining,Technology,Tan Steinbach
+B002,Python for Everyone,Technology,Charles Severance
+B003,Discrete Mathematics,Mathematics,Kenneth Rosen
+B004,Linear Algebra Essentials,Mathematics,Gilbert Strang
+B005,World History Basics,History,Norman Lowe
+B006,Modern Indian History,History,Bipan Chandra
+B007,Organic Chemistry I,Science,Paula Bruice
+B008,Fundamentals of Physics,Science,Halliday Resnick
+B009,Business Communication,Management,Lesikar Pettit
+B010,Principles of Marketing,Management,Philip Kotler
+B011,English Grammar in Use,Language,Raymond Murphy
+B012,Public Speaking Skills,Language,Dale Carnegie
